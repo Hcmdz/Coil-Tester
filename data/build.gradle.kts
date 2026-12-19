@@ -9,6 +9,7 @@ plugins {
 android {
     namespace = "org.coiltester.data"
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         minSdk = 24
