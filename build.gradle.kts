@@ -18,7 +18,7 @@ allprojects {
             force(
                 "org.bouncycastle:bcprov-jdk18on:1.87",
                 "org.bouncycastle:bcpkix-jdk18on:1.87",
-                "ch.qos.logback:logback-core:1.6.8",
+                "ch.qos.logback:logback-core:1.6.10",
                 "org.codehaus.plexus:plexus-utils:4.3.0",
                 "org.jdom:jdom2:2.0.6.1",
                 "org.apache.httpcomponents:httpclient:4.5.14",
